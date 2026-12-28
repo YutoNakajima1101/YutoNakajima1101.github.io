@@ -1,5 +1,5 @@
 ---
-title: '物理学徒、「面白い」の呪縛と「面白くない」の勇気のはざまで'
+title: '「面白い」の呪縛と「面白くない」の勇気'
 date: 2026-03-08
 permalink: /posts/2026/03/note_butsuri/
 tags:
