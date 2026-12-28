@@ -16,7 +16,7 @@ no. 1, pp.129–192 (1994)](https://journals.aps.org/rmp/pdf/10.1103/RevModPhys.
 
 
 * [Notes: Framing anomaly in Chern-Simons theory](/files/note/Framing_anomaly_note.pdf)（English）
-  * 概要（日本語）：[note](https://note.com/hadron_kyoto/n/nc5c1f78568dd)
+  * [概要（日本語）](https://note.com/hadron_kyoto/n/nc5c1f78568dd)
 
 
 * [Review: Fradkin-Shenker Continuity in Gauge Theories](/files/note/Stet_mech_final.pdf)（English）
